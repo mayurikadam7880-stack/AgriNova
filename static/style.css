@@ -1,43 +1,7 @@
 /* Google Font */
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:'Poppins',sans-serif;
-}
-
-body{
-    background:#f4fff4;
-    color:#222;
-}
-
-html{
-    scroll-behavior:smooth;
-}
-
-a{
-    text-decoration:none;
-}
-
-ul{
-    list-style:none;
-}
-
-img{
-    max-width:100%;
-    display:block;
-}
+*{margin:0; padding:0; box-sizing:border-box; font-family:'Poppins',sans-serif; } body{ background:#f4fff4; color:#222;}html{ scroll-behavior:smooth;}a{  text-decoration:none;}ul{list-style:none;}img{ max-width:100%; display:block;}
 /* HEADER */
-
-.header{
-    width:100%;
-    position:fixed;
-    top:0;
-    left:0;
-    background:#ffffff;
-    box-shadow:0 2px 15px rgba(0,0,0,.08);
-    z-index:1000;
-}
+.header{ width:100%; position:fixed; top:0; left:0; background:#ffffff;  box-shadow:0 2px 15px rgba(0,0,0,.08);  z-index:1000;}
 
 .navbar{
     width:90%;
@@ -46,41 +10,7 @@ img{
     height:80px;
     display:flex;
     justify-content:space-between;
-    align-items:center;
-}
-
-.logo{
-    font-size:26px;
-    font-weight:700;
-    color:#2E7D32;
-}
-
-.nav-menu{
-    display:flex;
-    gap:35px;
-}
-
-.nav-menu a{
-    color:#333;
-    font-weight:500;
-    transition:.3s;
-}
-
-.nav-menu a:hover{
-    color:#2E7D32;
-}
-
-.login-btn{
-    padding:12px 28px;
-    background:#2E7D32;
-    color:#fff;
-    border-radius:30px;
-    transition:.3s;
-}
-
-.login-btn:hover{
-    background:#1b5e20;
-}
+    align-items:center; } .logo{ font-size:26px; font-weight:700; color:#2E7D32; } .nav-menu{ display:flex; gap:35px; }.nav-menu a{ color:#333; font-weight:500; transition:.3s; } .nav-menu a:hover{   color:#2E7D32; } .login-btn{ padding:12px 28px; background:#2E7D32; color:#fff; border-radius:30px; transition:.3s;} .login-btn:hover{ background:#1b5e20;}
 
 /* HERO */
 
@@ -1465,6 +1395,48 @@ body.dark-mode h2{
 
     #irrigationStatus {
         font-size: 20px;
+    }
+
+}
+
+@media screen and (max-width: 768px) {
+
+    .hero {
+        min-height: auto !important;
+        height: auto !important;
+        padding: 70px 20px 40px !important;
+        margin: 0;
+    }
+
+    .hero-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .hero-content {
+        width: 100%;
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+        line-height: 1.2;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    .hero-image {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .hero-image img {
+        width: 100%;
+        height: auto;
     }
 
 }
