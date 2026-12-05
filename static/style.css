@@ -1398,37 +1398,6 @@ body.dark-mode h2{
     }
 
 }
-
-@media screen and (max-width: 768px) {
-
-    .hero {
-        min-height: auto !important;
-        height: auto !important;
-        padding: 70px 20px 40px !important;
-        margin: 0;
-    }
-
-    .hero-container {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        gap: 25px;
-    }
-
-    .hero-content {
-        width: 100%;
-        text-align: center;
-    }
-
-    .hero-content h1 {
-        font-size: 36px;
-        line-height: 1.2;
-    }
-
-    .hero-content p {
-        font-size: 15px;
-    }
-
     .hero-image {
         width: 100%;
         max-width: 400px;
@@ -1437,6 +1406,82 @@ body.dark-mode h2{
     .hero-image img {
         width: 100%;
         height: auto;
+    }
+
+}
+
+/* MOBILE HAMBURGER NAVBAR */
+
+.menu-toggle {
+    display: none;
+    background: #2e7d32;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 13px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+
+    .navbar {
+        width: 92%;
+        min-height: 75px;
+        height: auto;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 10px 0;
+        position: relative;
+    }
+
+    .logo {
+        font-size: 17px;
+        white-space: normal;
+        max-width: 75%;
+        line-height: 1.4;
+    }
+
+    .menu-toggle {
+        display: block;
+        margin-left: auto;
+    }
+
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+        padding: 10px 18px;
+        background: white;
+        box-shadow: 0 8px 15px rgba(0,0,0,.10);
+        white-space: normal;
+        z-index: 1001;
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+
+    .nav-menu li {
+        width: 100%;
+    }
+
+    .nav-menu a {
+        display: block;
+        width: 100%;
+        padding: 12px 0;
+    }
+
+    .nav-actions {
+        width: 100%;
+        justify-content: center;
+        gap: 12px;
+        flex-wrap: wrap;
     }
 
 }
