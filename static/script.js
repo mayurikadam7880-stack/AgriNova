@@ -683,3 +683,40 @@ async function loadIrrigationData() {
 }
 
 loadIrrigationData();
+
+
+// MOBILE NAVBAR MENU
+
+const menuToggle = document.getElementById("menuToggle");
+const navMenu = document.querySelector(".nav-menu");
+
+if (menuToggle && navMenu) {
+
+    menuToggle.addEventListener("click", function () {
+
+        navMenu.classList.toggle("active");
+
+        const isOpen = navMenu.classList.contains("active");
+
+        menuToggle.innerHTML = isOpen
+            ? '<i class="fas fa-times"></i>'
+            : '<i class="fas fa-bars"></i>';
+
+        menuToggle.setAttribute("aria-expanded", isOpen);
+
+    });
+
+    navMenu.querySelectorAll("a").forEach(function(link) {
+
+        link.addEventListener("click", function() {
+            navMenu.classList.remove("active");
+
+            menuToggle.innerHTML =
+                '<i class="fas fa-bars"></i>';
+
+            menuToggle.setAttribute("aria-expanded", "false");
+        });
+
+    });
+
+}
