@@ -1,7 +1,43 @@
 /* Google Font */
-*{margin:0; padding:0; box-sizing:border-box; font-family:'Poppins',sans-serif; } body{ background:#f4fff4; color:#222;}html{ scroll-behavior:smooth;}a{  text-decoration:none;}ul{list-style:none;}img{ max-width:100%; display:block;}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4fff4;
+    color:#222;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+a{
+    text-decoration:none;
+}
+
+ul{
+    list-style:none;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
 /* HEADER */
-.header{ width:100%; position:fixed; top:0; left:0; background:#ffffff;  box-shadow:0 2px 15px rgba(0,0,0,.08);  z-index:1000;}
+
+.header{
+    width:100%;
+    position:fixed;
+    top:0;
+    left:0;
+    background:#ffffff;
+    box-shadow:0 2px 15px rgba(0,0,0,.08);
+    z-index:1000;
+}
 
 .navbar{
     width:90%;
@@ -10,7 +46,41 @@
     height:80px;
     display:flex;
     justify-content:space-between;
-    align-items:center; } .logo{ font-size:26px; font-weight:700; color:#2E7D32; } .nav-menu{ display:flex; gap:35px; }.nav-menu a{ color:#333; font-weight:500; transition:.3s; } .nav-menu a:hover{   color:#2E7D32; } .login-btn{ padding:12px 28px; background:#2E7D32; color:#fff; border-radius:30px; transition:.3s;} .login-btn:hover{ background:#1b5e20;}
+    align-items:center;
+}
+
+.logo{
+    font-size:26px;
+    font-weight:700;
+    color:#2E7D32;
+}
+
+.nav-menu{
+    display:flex;
+    gap:35px;
+}
+
+.nav-menu a{
+    color:#333;
+    font-weight:500;
+    transition:.3s;
+}
+
+.nav-menu a:hover{
+    color:#2E7D32;
+}
+
+.login-btn{
+    padding:12px 28px;
+    background:#2E7D32;
+    color:#fff;
+    border-radius:30px;
+    transition:.3s;
+}
+
+.login-btn:hover{
+    background:#1b5e20;
+}
 
 /* HERO */
 
@@ -1398,6 +1468,37 @@ body.dark-mode h2{
     }
 
 }
+/*
+@media screen and (max-width: 768px) {
+
+    .hero {
+        min-height: auto !important;
+        height: auto !important;
+        padding: 70px 20px 40px !important;
+        margin: 0;
+    }
+
+    .hero-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .hero-content {
+        width: 100%;
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+        line-height: 1.2;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
     .hero-image {
         width: 100%;
         max-width: 400px;
@@ -1406,6 +1507,176 @@ body.dark-mode h2{
     .hero-image img {
         width: 100%;
         height: auto;
+    }
+
+} */
+
+
+/* =================================
+   AGRINOVA MOBILE RESPONSIVE FIX
+================================= */
+
+@media (max-width: 768px) {
+
+    html, body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    /* HERO */
+    .hero {
+        width: 90%;
+        min-height: auto;
+        height: auto;
+        margin: 0 auto;
+        padding: 120px 0 40px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        text-align: center;
+    }
+
+    .hero-text {
+        width: 100%;
+    }
+
+    .hero-text h1 {
+        font-size: 36px;
+        line-height: 1.2;
+    }
+
+    .hero-text p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero-image img {
+        width: 100%;
+        max-width: 450px;
+        margin: auto;
+    }
+
+    /* STATISTICS */
+    .stats {
+        width: 90%;
+        margin: 35px auto;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .stat-card {
+        padding: 20px 10px;
+    }
+
+    .stat-card h2 {
+        font-size: 27px;
+    }
+
+    /* FEATURES */
+    .features {
+        width: 90%;
+        margin: 60px auto;
+    }
+
+    .feature-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .feature-card {
+        padding: 20px 12px;
+    }
+
+    .feature-card h3 {
+        font-size: 17px;
+    }
+
+    .feature-card p {
+        font-size: 13px;
+    }
+
+    .section-title h2 {
+        font-size: 30px;
+    }
+
+    /* WEATHER DASHBOARD */
+    .weather-section {
+        padding: 50px 5%;
+    }
+
+    .weather-section .weather-grid,
+    .weather .weather-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .weather-card {
+        padding: 22px 10px;
+    }
+
+    .weather-card h2 {
+        font-size: 22px;
+    }
+
+    /* IRRIGATION */
+    .irrigation-section {
+        padding: 45px 5%;
+    }
+
+    .irrigation-card {
+        padding: 20px;
+    }
+
+    .irrigation-info {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    /* OTHER SECTIONS */
+    .about,
+    .disease-container,
+    .contact-container {
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .analytics-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+}
+
+/* SMALL MOBILE */
+@media (max-width: 480px) {
+
+    .hero {
+        padding-top: 110px;
+    }
+
+    .hero-text h1 {
+        font-size: 32px;
+    }
+
+    .hero-buttons a {
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+
+    .irrigation-info {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
 }
@@ -1484,4 +1755,169 @@ body.dark-mode h2{
         flex-wrap: wrap;
     }
 
+}
+
+/* Keep every page section within the mobile viewport. */
+@media (max-width: 768px) {
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: clip;
+    }
+
+    .header,
+    .footer {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .navbar {
+        width: calc(100% - 32px);
+    }
+
+    .logo {
+        max-width: calc(100% - 56px);
+        overflow-wrap: anywhere;
+    }
+
+    .hero {
+        width: calc(100% - 40px);
+        min-height: 0;
+        padding: 150px 0 32px;
+        gap: 24px;
+    }
+
+    .hero-text h1 {
+        font-size: clamp(30px, 8vw, 38px);
+        overflow-wrap: anywhere;
+    }
+
+    .hero-image,
+    .hero-image img,
+    .about-image,
+    .about-content {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .stats,
+    .features,
+    .about,
+    .disease,
+    .contact,
+    .analytics,
+    .weather {
+        width: calc(100% - 40px);
+        max-width: 100%;
+    }
+
+    .about,
+    .disease-container,
+    .contact-container {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .stat-card,
+    .feature-card,
+    .weather-card,
+    .analytics-card,
+    .contact-info,
+    .contact-form,
+    .upload-box,
+    .result-box {
+        min-width: 0;
+        padding: 20px;
+    }
+
+    .stat-card *,
+    .feature-card *,
+    .weather-card *,
+    .analytics-card *,
+    .irrigation-info > *,
+    .info-box {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .section-title h2,
+    .about-content h2 {
+        font-size: clamp(26px, 7vw, 32px);
+        overflow-wrap: anywhere;
+    }
+
+    .result-card {
+        width: calc(100% - 20px);
+        margin: 25px auto;
+    }
+
+    .footer {
+        box-sizing: border-box;
+    }
+
+    .footer-container {
+        width: calc(100% - 40px);
+        max-width: 100%;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 28px;
+        text-align: center;
+    }
+
+    .footer-social {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .footer-bottom {
+        padding-right: 20px;
+        padding-left: 20px;
+        overflow-wrap: anywhere;
+    }
+
+    .chatbot-window {
+        right: 16px;
+        width: min(350px, calc(100vw - 32px));
+    }
+
+    #topBtn {
+        bottom: 95px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        width: calc(100% - 32px);
+        padding-top: 145px;
+    }
+
+    .hero-text h1 {
+        font-size: clamp(28px, 9vw, 34px);
+    }
+
+    .hero-buttons {
+        gap: 10px;
+    }
+
+    .hero-buttons a {
+        padding: 12px 18px;
+    }
+
+    .stats,
+    .feature-grid,
+    .analytics-grid,
+    .weather-section .weather-grid,
+    .weather .weather-grid,
+    .irrigation-info {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .contact-info,
+    .contact-form,
+    .upload-box,
+    .result-box,
+    .irrigation-card {
+        padding: 18px;
+    }
 }
