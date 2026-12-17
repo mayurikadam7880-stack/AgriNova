@@ -73,7 +73,7 @@ py app.py
 ### 7. Open in Browser
 
 ```text
-http://127.0.0.1:5000
+https://agrinova-1m3z.onrender.com
 ```
 
 ## 🎯 Project Objective
