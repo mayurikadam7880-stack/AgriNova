@@ -1,35 +1,102 @@
-# Smart Agriculture AI
+# 🌱 Smart Agriculture AI
 
-## About
+### AI-Powered Smart Farming Assistant
 
-Smart Agriculture AI is a web-based application that helps identify crop diseases using AI and provides live weather information.
+## 📌 About the Project
 
-## Features
+Smart Agriculture AI is an intelligent web-based application designed to help farmers identify crop diseases using Artificial Intelligence and access real-time weather information.
 
-- User Signup and Login
-- Crop Disease Detection
-- AI Confidence Score
-- Disease Recommendation
-- Live Weather Dashboard
-- SQLite Database
+It provides disease detection, confidence scores, disease recommendations, and weather updates through a user-friendly interface.
 
-## Technologies
+## ✨ Features
+
+- 🔐 User Signup and Login
+- 🌿 AI-Based Crop Disease Detection
+- 📊 AI Confidence Score
+- 💡 Disease Prevention and Recommendations
+- 🌦️ Live Weather Dashboard
+- 🗄️ SQLite Database
+- 🌐 User-Friendly Interface
+
+## 🛠️ Technologies Used
 
 - Python
 - Flask
-- HTML
-- CSS
+- HTML5
+- CSS3
 - JavaScript
 - TensorFlow
 - Keras
 - SQLite
 - OpenWeather API
 
-## How to Run
+## 📂 Project Setup
 
-1. Open the project in VS Code.
-2. Open the terminal.
-3. Run:
+### 1. Clone the Repository
 
+```bash
+git clone https://github.com/mayurikadam7880-stack/AgriNova.git
+```
+
+### 2. Open Project Folder
+
+```bash
+cd AgriNova
+```
+
+### 3. Create Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+### 4. Activate Virtual Environment
+
+Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+### 5. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 6. Run the Application
+
+```bash
+python app.py
+```
+
+### 7. Open in Browser
+
+```text
+http://127.0.0.1:5000
+```
+
+## 🎯 Project Objective
+
+To support modern agriculture by using Artificial Intelligence and technology to help farmers identify crop diseases and make better farming decisions.
+
+## 🚀 Future Enhancements
+
+- Multilingual Support
+- AI Farming Chatbot
+- Smart Irrigation Recommendations
+- Advanced Crop Analysis
+
+## 👩‍💻 Developed By
+
+**Mayuri Kadam**
+
+Computer Engineering Student | Aspiring Software Developer
+
+GitHub: https://github.com/mayurikadam7880-stack
+
+---
+
+⭐ If you find this project useful, don't forget to give it a star!
 ```bash
 py app.py
