@@ -71,7 +71,7 @@ cd AgriNova
 ### 3. Create Virtual Environment
 
 ```bash
-python -m venv venv
+py -m venv venv
 ```
 
 ### 4. Activate Virtual Environment
@@ -89,7 +89,7 @@ pip install -r requirements.txt
 ### 6. Run the Application
 
 ```bash
-python app.py
+py app.py
 ```
 
 ### 7. Open in Browser
