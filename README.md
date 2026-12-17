@@ -1,36 +1,60 @@
-# 🌱 Smart Agriculture AI
+# 🌱 AgriNova – AI-Powered Smart Farming Assistant
 
-### AI-Powered Smart Farming Assistant
+<p align="center">
+  An intelligent web-based application that helps farmers detect crop diseases using Artificial Intelligence and access real-time weather information.
+</p>
+
+<p align="center">
+  🚀 **Live Demo:** https://agrinova-1m3z.onrender.com
+</p>
+
+---
 
 ## 📌 About the Project
 
-Smart Agriculture AI is an intelligent web-based application designed to help farmers identify crop diseases using Artificial Intelligence and access real-time weather information.
+AgriNova is an AI-powered Smart Agriculture application developed to support farmers through modern technology. It helps identify crop diseases from leaf images and provides disease recommendations along with live weather updates.
 
-It provides disease detection, confidence scores, disease recommendations, and weather updates through a user-friendly interface.
+The application provides a user-friendly interface with authentication and intelligent farming assistance.
 
 ## ✨ Features
 
 - 🔐 User Signup and Login
 - 🌿 AI-Based Crop Disease Detection
-- 📊 AI Confidence Score
-- 💡 Disease Prevention and Recommendations
+- 📊 AI Prediction Confidence Score
+- 💡 Disease Recommendations
 - 🌦️ Live Weather Dashboard
+- 🌱 Smart Farming Assistance
 - 🗄️ SQLite Database
-- 🌐 User-Friendly Interface
+- 🌐 Multilingual Support
 
 ## 🛠️ Technologies Used
 
-- Python
-- Flask
-- HTML5
-- CSS3
-- JavaScript
-- TensorFlow
-- Keras
-- SQLite
-- OpenWeather API
+| Technology | Purpose |
+|---|---|
+| Python | Backend Programming |
+| Flask | Web Framework |
+| HTML5 | Structure |
+| CSS3 | Styling |
+| JavaScript | Frontend Interactivity |
+| TensorFlow | Deep Learning |
+| Keras | Model Development |
+| MobileNetV2 | Image Classification |
+| SQLite | Database |
+| OpenWeather API | Weather Information |
 
-## 📂 Project Setup
+## 🧠 AI Model
+
+- Deep Learning based Image Classification
+- MobileNetV2 Transfer Learning
+- 15-Class Crop Disease Classification
+
+## 🚀 Live Demo
+
+**Try AgriNova here:**
+
+https://agrinova-1m3z.onrender.com
+
+## 💻 Installation and Setup
 
 ### 1. Clone the Repository
 
@@ -38,7 +62,7 @@ It provides disease detection, confidence scores, disease recommendations, and w
 git clone https://github.com/mayurikadam7880-stack/AgriNova.git
 ```
 
-### 2. Open Project Folder
+### 2. Navigate to Project Folder
 
 ```bash
 cd AgriNova
@@ -47,12 +71,10 @@ cd AgriNova
 ### 3. Create Virtual Environment
 
 ```bash
-py -m venv venv
+python -m venv venv
 ```
 
 ### 4. Activate Virtual Environment
-
-Windows:
 
 ```bash
 venv\Scripts\activate
@@ -67,36 +89,32 @@ pip install -r requirements.txt
 ### 6. Run the Application
 
 ```bash
-py app.py
+python app.py
 ```
 
 ### 7. Open in Browser
 
-```text
-https://agrinova-1m3z.onrender.com
-```
+http://127.0.0.1:5000
 
 ## 🎯 Project Objective
 
-To support modern agriculture by using Artificial Intelligence and technology to help farmers identify crop diseases and make better farming decisions.
+The main objective of AgriNova is to use Artificial Intelligence to support farmers in identifying crop diseases and accessing useful farming information.
 
-## 🚀 Future Enhancements
+## 🔮 Future Enhancements
 
-- Multilingual Support
-- AI Farming Chatbot
+- Advanced AI Farming Chatbot
 - Smart Irrigation Recommendations
-- Advanced Crop Analysis
+- More Crop Disease Classes
+- Improved Farming Analytics
 
 ## 👩‍💻 Developed By
 
 **Mayuri Kadam**
 
-Computer Engineering Student | Aspiring Software Developer
+Computer Engineering Student | Aspiring Frontend Developer
 
 GitHub: https://github.com/mayurikadam7880-stack
 
 ---
 
-⭐ If you find this project useful, don't forget to give it a star!
-```bash
-py app.py
+⭐ If you find this project useful, please give it a star!
